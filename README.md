@@ -8,7 +8,7 @@
 
 ### 🚀 About Me
 
-- 🎓 First-year CS student at Fayoum University, transferring into Engineering
+- 🎓 Second-year CS student at Fayoum University, transferring into Engineering
 - 🕹️ Building **ArcadeGames** — a C++/raylib arcade collection (XO, Connect 4, Snake, Pong) deployed via WebAssembly
 - 💬 Ask me about C++, competitive programming, or game dev
 - ⚡ Fun fact: I optimize how I learn as much as what I learn
