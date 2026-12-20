@@ -1,4 +1,4 @@
-# Kamolia00-<div align="center">
+<div align="center">
 
 # Hello! I'm Kamal 👋
 
@@ -9,7 +9,7 @@
 ### 🚀 About Me
 
 - 🎓 Second-year CS student at Fayoum University, transferring into Engineering
-- 🕹️ Building **ArcadeGames** — a C++/raylib arcade collection (XO, Connect 4, Snake, Pong) deployed via WebAssembly
+- 🕹️ Building **ArcadeGames**, a C++/raylib arcade collection (XO, Connect 4, Snake, Pong) deployed via WebAssembly
 - 💬 Ask me about C++, competitive programming, or game dev
 - ⚡ Fun fact: I optimize how I learn as much as what I learn
 
@@ -25,21 +25,21 @@
 ![DSA](https://img.shields.io/badge/-DSA-FF6B6B?style=for-the-badge)
 ![OOP](https://img.shields.io/badge/-OOP-1E90FF?style=for-the-badge)
 ![Problem Solving](https://img.shields.io/badge/-Problem%20Solving-2E8B57?style=for-the-badge)
-![AI](https://img.shields.io/badge/-AI-10A37F?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/-Prompting-000000?style=for-the-badge)
 
 ### 🎮 Featured Projects
 
-**[ArcadeGames](https://github.com/Kamolia00/ArcadeGames)** — C++/raylib arcade collection (XO, Connect 4, Snake, Pong), CMake + MinGW-W64, deployed to GitHub Pages via Emscripten/WASM.
+**[ArcadeGames](https://github.com/Kamolia00/ArcadeGames)**: C++/raylib arcade collection (XO, Connect 4, Snake, Pong), built with CMake + MinGW-W64 and deployed to GitHub Pages via Emscripten/WASM.
 
 ### 📊 GitHub Stats
 
-<p>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Kamolia00&show_icons=true&theme=radical" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kamolia00&layout=compact&theme=radical" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kamolia00&show_icons=true&theme=radical" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kamolia00&layout=compact&theme=radical" />
 </p>
 
-![Contribution Graph](https://github-readme-streak-stats.herokuapp.com/?user=Kamolia00&theme=radical)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Kamolia00&theme=radical" />
+</p>
 
 ### 🔗 Connect With Me
 
